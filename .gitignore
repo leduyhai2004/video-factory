@@ -1,0 +1,20 @@
+# Local dependencies and caches
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+.claude/settings.local.json
+
+# Working video projects and render intermediates
+/projects/
+
+# OS metadata
+.DS_Store
+Thumbs.db
