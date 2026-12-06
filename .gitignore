@@ -15,6 +15,9 @@ __pycache__/
 # Working video projects and render intermediates
 /projects/
 
+# Local reference videos
+/assets/**/*.mp4
+
 # OS metadata
 .DS_Store
 Thumbs.db
