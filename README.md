@@ -90,3 +90,11 @@ ffprobe -v error -show_entries 'stream=codec_type,width,height,r_frame_rate,dura
 ```
 
 Lệnh xuất ghi 1920 × 1080, 30 fps, H.264 và AAC. WAV cung cấp cho lệnh có thể là bản mix đã duyệt. Nếu xuất lại, chọn tên MP4 mới. Trên Windows, lưu đầu ra ở ổ đĩa cục bộ hỗ trợ hard link, như NTFS. Khi bàn giao bản hoàn chỉnh, mở kiểm tra MP4 và ảnh thumbnail ở kích thước nhỏ, rồi giao cùng `publishing/tieu-de.txt`, `publishing/mo-ta.txt` và `publishing/thumbnail.png`.
+
+## Nhân vật hoạt hình
+
+Skill `toon-character` trong `.agents/skills/` tạo nhân vật tròn, viền mực, mắt to bằng Three.js và dùng chung bộ xương cùng tư thế giữa các video. Ví dụ ở `projects/hs-gv` (chế độ `toon`).
+
+## Blender cho tài sản 3D
+
+AI gọi Blender 5.3 ở chế độ không giao diện qua `tools/blender.cmd`, không cần MCP hay plugin. Ví dụ dự án `pov-hanh-lang-blender`: `tools/blender.cmd -b --factory-startup --python projects/pov-hanh-lang-blender/blender/build_figure.py -- projects/pov-hanh-lang-blender/blender/out/figure.glb`. Script Python tạo mesh, rig, clip và xuất GLB, rồi Three.js nạp bằng `GLTFLoader` và `AnimationMixer`. Texture CC0 từ Poly Haven, ghi ở `scene/assets/LICENSES.md`.
